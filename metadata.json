@@ -1,0 +1,7 @@
+{
+  "name": "Delta Robot Control Interface",
+  "description": "A modern, functional web interface to control a Delta Robot and conveyor belt, simulating serial communication with an Arduino controller.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
